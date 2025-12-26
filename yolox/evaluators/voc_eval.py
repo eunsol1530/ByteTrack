@@ -7,7 +7,7 @@
 
 import os
 import pickle
-import xml.etree.ElementTree as ET
+import defusedxml.ElementTree as ET
 
 import numpy as np
 
